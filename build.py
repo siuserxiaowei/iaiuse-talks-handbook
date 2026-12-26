@@ -415,6 +415,7 @@ def build():
         <div class="hero-cta">
           <a href="#seo-workbench" class="btn-primary">打开 SEO 找词工作台 &amp; 提示词库</a>
           <a href="#slides-gallery" class="btn-secondary">浏览 33 页 Keynote 视觉精校</a>
+          <a href="assets/google-seo-v4.pdf" target="_blank" rel="noopener" class="btn-secondary">在线打开完整 PDF ↗</a>
         </div>
 
         <div class="trust-strip">
@@ -553,9 +554,9 @@ def build():
             <p class="section-desc">把大雨工作坊的六步路线、课堂陷阱案例、全套可复制 Prompt 与跨模型 v2 Go/Kill 商业计算器整合为一站式零后端交互工具。</p>
           </div>
           <div style="display:flex;gap:10px;flex-wrap:wrap">
+            <a class="icon-btn" href="assets/google-seo-v4.pdf" target="_blank" rel="noopener">在线阅读 / 下载 33 页 PDF (4.7M) ↗</a>
             <a class="icon-btn" href="https://iaiuse.com/talks/google-seo/" target="_blank" rel="noopener">工作坊原页 ↗</a>
             <a class="icon-btn" href="https://iaiuse.com/talks/google-seo/practice/" target="_blank" rel="noopener">原版跟练手册 ↗</a>
-            <a class="icon-btn" href="https://iaiuse.com/talks/google-seo/google-seo.pdf" target="_blank" rel="noopener">原版 PDF (4.7M) ↗</a>
           </div>
         </div>
 
@@ -885,7 +886,7 @@ def build():
         <strong>IAIUSE 全站多模型精解手册</strong> · 资料源归属大雨（Richardson / <a href="https://iaiuse.com/talks/" target="_blank" rel="noopener">iaiuse.com/talks/</a>），本页为个人学习整理与多模型交叉批判笔记。
       </div>
       <div>
-        编撰：GPT-6.3-Astra ×4 主力 · Gemini Neon &amp; Carbon 校对 · 2026-12-26
+        编撰：GPT-6.3-Astra ×4 主力 · Gemini Neon &amp; Carbon 校对 · <a href="https://github.com/siuserxiaowei/iaiuse-talks-handbook" target="_blank" rel="noopener">GitHub 全量仓库 ↗</a> · 2026-12-26
       </div>
     </div>
   </footer>

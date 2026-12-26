@@ -2,7 +2,7 @@
 
 > **交付目标**。把一个产品想法变成一个值得先验证的英文关键词，并把验证链路接到真实用户。
 >
-> **资料校验**。`raw/site_google_seo.pdf` 与 `raw/wechat_google_seo_v4.pdf` 均为 33 页，SHA-256 都是 `8b4c134139b2f44bd190be9ee6bfdea30f8bc0f8dbd05ba6ed9f13826b6b6583`。PDF 文本层存在 Keynote 单字错位，以下按 `raw/pdf_slides/` 关键页图片、`raw/google_seo_v4_pdf_plain.txt`、主页与跟练页交叉校正，已删除残缺乱码。
+> **资料校验**。官网原版 PDF 与微信群分享版 `assets/google-seo-v4.pdf` 均为 33 页，SHA-256 都是 `8b4c134139b2f44bd190be9ee6bfdea30f8bc0f8dbd05ba6ed9f13826b6b6583`。PDF 文本层存在 Keynote 单字错位，以下按 `assets/slides/` 关键页图片、`assets/google-seo-v4.pdf` 文本与逐页图像、主页与跟练页交叉校正，已删除残缺乱码。
 
 ## 0. 一页执行版
 
@@ -373,7 +373,7 @@ Google 可以理解为一个很大的资料库。先收录页面，再找意思�
 
 **AI 使用总规则**。AI 可以发散词、归并文字和提出问题，不能替你伪造 Volume、KD、排名、流量、趋势或真实用户反馈。需要数据时，去对应工具查，回来填入，未知一律写「待查」。
 
-**HTML 核对结果**。`raw/talk_google_seo_practice.html` 的 8 个 section、复制按钮文本与 `practice.txt` 一致，图片均为内嵌截图，没有发现额外隐藏 Prompt、评分项或加练步骤。
+**HTML 核对结果**。在线跟练页（`https://iaiuse.com/talks/google-seo/practice/`） 的 8 个 section、复制按钮文本与 `practice.txt` 一致，图片均为内嵌截图，没有发现额外隐藏 Prompt、评分项或加练步骤。
 
 ---
 
@@ -500,9 +500,9 @@ Google 可以理解为一个很大的资料库。先收录页面，再找意思�
 
 ## 资料来源
 
-- `raw/talk_google_seo.txt`
-- `raw/talk_google_seo_practice.txt`
-- `raw/talk_google_seo_practice.html`
-- `raw/google_seo_v4_pdf_plain.txt`
-- `raw/pdf_slides/slide-01.png` 至 `slide-33.png`
-- `raw/posts/50_seo_and_core_methods.md`
+- 工作坊主页（`https://iaiuse.com/talks/google-seo/`）
+- 在线跟练手册（`https://iaiuse.com/talks/google-seo/practice/`）
+- 在线跟练页（`https://iaiuse.com/talks/google-seo/practice/`）
+- `assets/google-seo-v4.pdf` 文本与逐页图像
+- `assets/slides/slide-01.jpg` 至 `slide-33.jpg`
+- 《搜索正在从“给答案”走向“完成任务”：SEO 之后会发生什么？》
